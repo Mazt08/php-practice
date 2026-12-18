@@ -1,22 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="index.php" method="post">
+        <label>quantity</label><br>
+        <input type="text" name="quantity"><br>
+        <input type="submit" value="total">
+    </form>
+</body>
+</html>
+
 <?php
-//integers
-$name = "John Doe";
-$food = "pizza";
-$email = "johndoe123@example.com";
-//num
-$age = 22;
-$users = 3;
-$quantity = 4;
-//float
-$gpa = 2.5;
-$price = 4.99;
-//boolean
-$online = true;
-$employed = false;
+    $item = "pizza";
+    $price = 5.99;
+    $quantity = $_POST["quantity"];
+    $total = null;
+    
+    $total = $price * $quantity;
 
-$total = null;
-
-echo "{$name} ordered {$quantity}x {$food} <br>";
-$total = $quantity * $price;
-echo "the price will be \${$total}";
+    echo "You have ordered  {$quantity} x {$item}s <br>";
+    echo "The total will be \${$total}";
 ?>
